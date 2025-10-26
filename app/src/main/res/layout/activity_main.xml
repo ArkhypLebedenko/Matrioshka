@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <GridLayout
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:background="@color/light_grey_background_color">
+
+        <ImageButton
+            android:id="@+id/btn_alphabet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:adjustViewBounds="true"
+            android:background="@null"
+            android:scaleType="fitCenter"
+            android:src="@drawable/alphabet_background" />
+
+        <ImageButton
+            android:id="@+id/btn_colors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/colors_background"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:background="@null" />
+
+        <ImageButton
+            android:id="@+id/btn_numbers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/numbers_background"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:background="@null" />
+
+        <ImageButton
+            android:id="@+id/btn_lessons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/lessons_background"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:background="@null" />
+
+    </GridLayout>
+</ScrollView>
